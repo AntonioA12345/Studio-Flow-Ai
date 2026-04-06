@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": false,
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@studioflow/types": ["packages/types/src/index.ts"],
+      "@studioflow/core": ["packages/core/src/index.ts"],
+      "@studioflow/prompts": ["packages/prompts/src/index.ts"],
+      "@studioflow/ui/*": ["packages/ui/src/*"]
+    }
+  }
+}

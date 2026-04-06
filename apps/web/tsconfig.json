@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./*"],
+      "@studioflow/types": ["../../packages/types/src/index.ts"],
+      "@studioflow/core": ["../../packages/core/src/index.ts"],
+      "@studioflow/prompts": ["../../packages/prompts/src/index.ts"],
+      "@studioflow/ui/*": ["../../packages/ui/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
