@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["@figma/plugin-typings"],
+    "paths": {
+      "@studioflow/types": ["../../packages/types/src/index.ts"],
+      "@studioflow/core": ["../../packages/core/src/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}
